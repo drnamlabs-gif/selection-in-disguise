@@ -1,0 +1,287 @@
+== RA Nguyen: success / median test R2 per arm, kappa sweep
+-- kappa=0  mean lib share of spend (rdo)=0.000
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(1.0), np.float64(0.99), np.float64(0.9), np.float64(0.88), np.float64(0.99), np.float64(0.99), np.float64(0.98), np.float64(0.98), np.float64(0.91), np.float64(0.91)] mean=0.953
+  rdo_placebo  succ [np.float64(0.12), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.04), np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.0), np.float64(0.01)] mean=0.023
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 1.0, 1.0, 0.9998, 1.0, 1.0, 1.0, 1.0, 1.0] mean=1.0000
+  rdo_placebo  R2   [0.997, 0.9968, 0.9938, 0.9945, 0.9428, 0.9974, 0.9991, 0.9827, 0.8962, 0.9721] mean=0.9772
+  rdo-sc [success] meandiff=+0.6000 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-sc [test_r2] meandiff=+0.0116 Wilcoxon p=0.0156 sig+=6 sig-=0
+  rdo-sc OR=79.67 p=1.06e-109
+  rdo-rdo_placebo [success] meandiff=+0.9300 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.0227 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo OR=4269.52 p=4.96e-68
+  rdo_placebo-sc [success] meandiff=-0.3300 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.0111 Wilcoxon p=0.00195 sig+=0 sig-=9
+  rdo_placebo-sc OR=0.02 p=1.27e-51
+-- kappa=0.001  mean lib share of spend (rdo)=0.034
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(1.0), np.float64(0.99), np.float64(0.9), np.float64(0.88), np.float64(0.99), np.float64(0.99), np.float64(0.98), np.float64(0.98), np.float64(0.91), np.float64(0.91)] mean=0.953
+  rdo_placebo  succ [np.float64(0.12), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.04), np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.0), np.float64(0.01)] mean=0.023
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 1.0, 1.0, 0.9998, 1.0, 1.0, 1.0, 1.0, 1.0] mean=1.0000
+  rdo_placebo  R2   [0.9971, 0.997, 0.9942, 0.9939, 0.939, 0.9971, 0.9991, 0.9817, 0.8844, 0.9701] mean=0.9754
+  rdo-sc [success] meandiff=+0.6000 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-sc [test_r2] meandiff=+0.0116 Wilcoxon p=0.0156 sig+=6 sig-=0
+  rdo-sc OR=79.67 p=1.06e-109
+  rdo-rdo_placebo [success] meandiff=+0.9300 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.0246 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo OR=4269.52 p=4.96e-68
+  rdo_placebo-sc [success] meandiff=-0.3300 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.0130 Wilcoxon p=0.00195 sig+=0 sig-=9
+  rdo_placebo-sc OR=0.02 p=1.27e-51
+-- kappa=0.01  mean lib share of spend (rdo)=0.251
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(1.0), np.float64(0.98), np.float64(0.89), np.float64(0.87), np.float64(0.99), np.float64(0.99), np.float64(0.98), np.float64(0.98), np.float64(0.91), np.float64(0.91)] mean=0.950
+  rdo_placebo  succ [np.float64(0.1), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.02), np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.0), np.float64(0.01)] mean=0.019
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 1.0, 1.0, 0.9998, 1.0, 1.0, 1.0, 1.0, 1.0] mean=1.0000
+  rdo_placebo  R2   [0.9963, 0.9953, 0.9915, 0.9882, 0.9061, 0.9954, 0.9988, 0.9685, 0.8668, 0.9617] mean=0.9669
+  rdo-sc [success] meandiff=+0.5970 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-sc [test_r2] meandiff=+0.0116 Wilcoxon p=0.0156 sig+=6 sig-=0
+  rdo-sc OR=72.41 p=1.94e-111
+  rdo-rdo_placebo [success] meandiff=+0.9310 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.0331 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo OR=4168.74 p=5.01e-72
+  rdo_placebo-sc [success] meandiff=-0.3340 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.0215 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.02 p=8.54e-50
+-- kappa=0.03  mean lib share of spend (rdo)=0.490
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(1.0), np.float64(0.98), np.float64(0.84), np.float64(0.84), np.float64(0.99), np.float64(0.98), np.float64(0.98), np.float64(0.98), np.float64(0.88), np.float64(0.88)] mean=0.935
+  rdo_placebo  succ [np.float64(0.07), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.01), np.float64(0.02), np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.01)] mean=0.012
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 1.0, 1.0, 0.9998, 1.0, 1.0, 1.0, 1.0, 1.0] mean=1.0000
+  rdo_placebo  R2   [0.9932, 0.9911, 0.9886, 0.9859, 0.8807, 0.991, 0.998, 0.9649, 0.8313, 0.9454] mean=0.9570
+  rdo-sc [success] meandiff=+0.5820 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-sc [test_r2] meandiff=+0.0116 Wilcoxon p=0.0156 sig+=6 sig-=0
+  rdo-sc OR=52.58 p=1.65e-114
+  rdo-rdo_placebo [success] meandiff=+0.9230 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.0430 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo OR=6542.06 p=6.43e-57
+  rdo_placebo-sc [success] meandiff=-0.3410 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.0314 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.01 p=8.84e-44
+-- kappa=0.1  mean lib share of spend (rdo)=0.757
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(1.0), np.float64(0.96), np.float64(0.73), np.float64(0.71), np.float64(0.99), np.float64(0.95), np.float64(0.98), np.float64(0.94), np.float64(0.72), np.float64(0.61)] mean=0.859
+  rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.01)] mean=0.004
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 1.0, 1.0, 0.9998, 1.0, 1.0, 1.0, 1.0, 1.0] mean=1.0000
+  rdo_placebo  R2   [0.9737, 0.9653, 0.9603, 0.9624, 0.7611, 0.9793, 0.9846, 0.88, 0.7503, 0.9365] mean=0.9153
+  rdo-sc [success] meandiff=+0.5060 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-sc [test_r2] meandiff=+0.0116 Wilcoxon p=0.0156 sig+=6 sig-=0
+  rdo-sc OR=22.51 p=1.4e-102
+  rdo-rdo_placebo [success] meandiff=+0.8550 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.0846 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo OR=7519.41 p=3.17e-43
+  rdo_placebo-sc [success] meandiff=-0.3490 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.0730 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.00 p=3.33e-27
+-- kappa=0.2  mean lib share of spend (rdo)=0.864
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(0.99), np.float64(0.9), np.float64(0.43), np.float64(0.54), np.float64(0.98), np.float64(0.93), np.float64(0.94), np.float64(0.9), np.float64(0.26), np.float64(0.17)] mean=0.704
+  rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.01)] mean=0.004
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 0.9999, 1.0, 0.9998, 1.0, 1.0, 1.0, 0.9938, 0.9972] mean=0.9991
+  rdo_placebo  R2   [0.9638, 0.9427, 0.9271, 0.938, 0.7089, 0.9644, 0.971, 0.8363, 0.7081, 0.9283] mean=0.8889
+  rdo-sc [success] meandiff=+0.3510 Wilcoxon p=0.00391 sig+=9 sig-=0
+  rdo-sc [test_r2] meandiff=+0.0107 Wilcoxon p=0.0156 sig+=6 sig-=0
+  rdo-sc OR=8.78 p=3.4e-64
+  rdo-rdo_placebo [success] meandiff=+0.7000 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.1102 Wilcoxon p=0.00195 sig+=10 sig-=0
+  rdo-rdo_placebo OR=3589.91 p=1.77e-43
+  rdo_placebo-sc [success] meandiff=-0.3490 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.0995 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.00 p=3.33e-27
+-- kappa=0.3  mean lib share of spend (rdo)=0.723
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(0.99), np.float64(0.78), np.float64(0.27), np.float64(0.35), np.float64(0.94), np.float64(0.71), np.float64(0.84), np.float64(0.84), np.float64(0.0), np.float64(0.0)] mean=0.572
+  rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.002
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 0.9998, 0.9999, 0.9998, 1.0, 1.0, 1.0, -1.0, -1.0] mean=0.5999
+  rdo_placebo  R2   [0.9617, 0.9284, 0.9224, 0.9152, 0.6867, 0.9568, 0.9664, 0.7951, -1.0, -1.0] mean=0.5133
+  rdo-sc [success] meandiff=+0.2190 Wilcoxon p=0.131 sig+=5 sig-=0
+  rdo-sc [test_r2] meandiff=-0.3884 Wilcoxon p=0.938 sig+=4 sig-=2
+  rdo-sc OR=3.83 p=1.13e-30
+  rdo-rdo_placebo [success] meandiff=+0.5700 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.0867 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo OR=5153.72 p=3.08e-22
+  rdo_placebo-sc [success] meandiff=-0.3510 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.4751 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.00 p=1.39e-18
+-- kappa=0.5  mean lib share of spend (rdo)=0.759
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(0.99), np.float64(0.64), np.float64(0.2), np.float64(0.17), np.float64(0.72), np.float64(0.51), np.float64(0.39), np.float64(0.66), np.float64(0.0), np.float64(0.0)] mean=0.428
+  rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.001
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 0.9994, 0.9992, 0.9994, 1.0, 0.9999, 1.0, -1.0, -1.0] mean=0.5998
+  rdo_placebo  R2   [0.9574, 0.9139, 0.9102, 0.9035, 0.682, 0.9308, 0.9599, 0.7163, -1.0, -1.0] mean=0.4974
+  rdo-sc [success] meandiff=+0.0750 Wilcoxon p=0.557 sig+=3 sig-=2
+  rdo-sc [test_r2] meandiff=-0.3886 Wilcoxon p=0.945 sig+=3 sig-=3
+  rdo-sc OR=1.57 p=4.55e-05
+  rdo-rdo_placebo [success] meandiff=+0.4270 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.1024 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo OR=11437.21 p=9.19e-12
+  rdo_placebo-sc [success] meandiff=-0.3520 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.4910 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.00 p=2.62e-12
+-- kappa=0.6  mean lib share of spend (rdo)=0.767
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(0.98), np.float64(0.57), np.float64(0.17), np.float64(0.12), np.float64(0.4), np.float64(0.42), np.float64(0.36), np.float64(0.57), np.float64(0.0), np.float64(0.0)] mean=0.359
+  rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.001
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 1.0, 0.9988, 0.9986, 0.9973, 0.9998, 0.9999, 1.0, -1.0, -1.0] mean=0.5994
+  rdo_placebo  R2   [0.9574, 0.9139, 0.9102, 0.9035, 0.682, 0.9308, 0.9599, 0.7163, -1.0, -1.0] mean=0.4974
+  rdo-sc [success] meandiff=+0.0060 Wilcoxon p=1 sig+=2 sig-=2
+  rdo-sc [test_r2] meandiff=-0.3890 Wilcoxon p=0.383 sig+=2 sig-=4
+  rdo-sc OR=1.04 p=0.74
+  rdo-rdo_placebo [success] meandiff=+0.3580 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.1020 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo OR=5579.02 p=5.7e-13
+  rdo_placebo-sc [success] meandiff=-0.3520 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.4910 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.00 p=2.62e-12
+-- kappa=0.7  mean lib share of spend (rdo)=0.773
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(0.96), np.float64(0.48), np.float64(0.13), np.float64(0.03), np.float64(0.35), np.float64(0.34), np.float64(0.25), np.float64(0.47), np.float64(0.0), np.float64(0.0)] mean=0.301
+  rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.001
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 0.9995, 0.9983, 0.9974, 0.9971, 0.9993, 0.9996, 0.9994, -1.0, -1.0] mean=0.5991
+  rdo_placebo  R2   [0.9459, 0.9124, 0.8934, 0.8916, 0.5293, 0.9219, 0.9588, 0.6737, -1.0, -1.0] mean=0.4727
+  rdo-sc [success] meandiff=-0.0520 Wilcoxon p=0.492 sig+=1 sig-=3
+  rdo-sc [test_r2] meandiff=-0.3893 Wilcoxon p=0.301 sig+=2 sig-=5
+  rdo-sc OR=0.71 p=0.00324
+  rdo-rdo_placebo [success] meandiff=+0.3000 Wilcoxon p=0.00781 sig+=7 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.1263 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo OR=2793.31 p=5.35e-13
+  rdo_placebo-sc [success] meandiff=-0.3520 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.5157 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.00 p=2.62e-12
+-- kappa=1  mean lib share of spend (rdo)=0.780
+  sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353
+  rdo          succ [np.float64(0.87), np.float64(0.12), np.float64(0.0), np.float64(0.0), np.float64(0.07), np.float64(0.23), np.float64(0.1), np.float64(0.21), np.float64(0.0), np.float64(0.0)] mean=0.160
+  rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.001
+  sc           R2   [1.0, 1.0, 0.9997, 0.9988, 0.9895, 1.0, 0.9999, 0.9973, 0.9024, 0.9964] mean=0.9884
+  rdo          R2   [1.0, 0.9931, 0.9966, 0.991, 0.9783, 0.9977, 0.9985, 0.9853, -1.0, -1.0] mean=0.5940
+  rdo_placebo  R2   [0.9297, 0.9054, 0.8505, 0.8569, 0.4452, 0.8961, 0.923, 0.6476, -1.0, -1.0] mean=0.4454
+  rdo-sc [success] meandiff=-0.1930 Wilcoxon p=0.0195 sig+=0 sig-=6
+  rdo-sc [test_r2] meandiff=-0.3943 Wilcoxon p=0.00391 sig+=0 sig-=8
+  rdo-sc OR=0.20 p=3.69e-29
+  rdo-rdo_placebo [success] meandiff=+0.1590 Wilcoxon p=0.0312 sig+=5 sig-=0
+  rdo-rdo_placebo [test_r2] meandiff=+0.1486 Wilcoxon p=0.00781 sig+=8 sig-=0
+  rdo-rdo_placebo OR=758.75 p=1.65e-10
+  rdo_placebo-sc [success] meandiff=-0.3520 Wilcoxon p=0.00195 sig+=0 sig-=8
+  rdo_placebo-sc [test_r2] meandiff=-0.5430 Wilcoxon p=0.00195 sig+=0 sig-=10
+  rdo_placebo-sc OR=0.00 p=2.62e-12
+wall RA {'rdo': 1.34, 'rdo_placebo': 8.7, 'sc': 1.2} lib size 617.467
+measured kappa RA: 0.0223 (through origin), 0.0231 (with intercept), n=3000
+measured kappa RB: 0.0305 (through origin), 0.0085 (with intercept), n=1500
+
+== RB PMLB median test R2, kappa sweep
+-- kappa=0
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [0.935, 0.576, 0.996, 0.253, 0.602]
+  rdo_placebo  [0.931, 0.734, 0.9, 0.479, 0.686]
+  rdo-sc meandiff=-0.0937 Wilcoxon p=0.188 sig+=1 sig-=3 per=[('neavote', -0.002, 0.9163235646950951), ('faculty', -0.1888, 0.014926506074249344), ('rabe', 0.0466, 2.164654173160464e-32), ('vineyard', -0.2059, 0.0007727889779456749), ('elusage', -0.1182, 3.0526189913603065e-05)]
+  rdo-rdo_placebo meandiff=-0.0733 Wilcoxon p=0.438 sig+=1 sig-=3 per=[('neavote', 0.0045, 0.2962312148886288), ('faculty', -0.1576, 0.045352084894026784), ('rabe', 0.0961, 2.40355060806089e-33), ('vineyard', -0.2253, 0.00017394695435639062), ('elusage', -0.0843, 0.00710503506453239)]
+-- kappa=0.001
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [0.935, 0.608, 0.996, 0.259, 0.602]
+  rdo_placebo  [0.931, 0.734, 0.896, 0.481, 0.679]
+  rdo-sc meandiff=-0.0863 Wilcoxon p=0.188 sig+=1 sig-=3 per=[('neavote', -0.0024, 0.9980504574774791), ('faculty', -0.1568, 0.016572491845609095), ('rabe', 0.0465, 1.3099552704274586e-32), ('vineyard', -0.2003, 0.0013057230152440352), ('elusage', -0.1182, 1.3431909691879524e-05)]
+  rdo-rdo_placebo meandiff=-0.0642 Wilcoxon p=0.438 sig+=1 sig-=3 per=[('neavote', 0.0038, 0.3229805089213593), ('faculty', -0.1256, 0.048329492145592116), ('rabe', 0.0998, 2.00790448330591e-33), ('vineyard', -0.2218, 0.00016676410764636092), ('elusage', -0.0773, 0.019177005539746463)]
+-- kappa=0.01
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [0.934, 0.632, 0.995, 0.281, 0.625]
+  rdo_placebo  [0.932, 0.707, 0.879, 0.455, 0.685]
+  rdo-sc meandiff=-0.0727 Wilcoxon p=0.188 sig+=1 sig-=3 per=[('neavote', -0.0029, 0.9619982760696958), ('faculty', -0.1329, 0.039789770833293124), ('rabe', 0.0459, 1.3899334225891012e-32), ('vineyard', -0.1785, 0.0038839824448617987), ('elusage', -0.095, 3.899425697705413e-05)]
+  rdo-rdo_placebo meandiff=-0.0380 Wilcoxon p=0.625 sig+=1 sig-=2 per=[('neavote', 0.0027, 0.33020988709194377), ('faculty', -0.0746, 0.22595906405965596), ('rabe', 0.1162, 1.781376897916626e-33), ('vineyard', -0.1745, 0.011175582102117037), ('elusage', -0.0595, 0.011175582102117037)]
+-- kappa=0.03
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [0.935, 0.71, 0.993, 0.401, 0.629]
+  rdo_placebo  [0.932, 0.738, 0.87, 0.502, 0.641]
+  rdo-sc meandiff=-0.0325 Wilcoxon p=0.188 sig+=1 sig-=1 per=[('neavote', -0.0018, 0.7213203074152306), ('faculty', -0.0553, 0.7213203074152306), ('rabe', 0.0441, 1.101685283333805e-31), ('vineyard', -0.0582, 0.06592839301970158), ('elusage', -0.0911, 0.00027245961346118036)]
+  rdo-rdo_placebo meandiff=-0.0030 Wilcoxon p=0.812 sig+=1 sig-=1 per=[('neavote', 0.0031, 0.4073403882190796), ('faculty', -0.0287, 0.7221688891187235), ('rabe', 0.1235, 1.9494052684882395e-33), ('vineyard', -0.1012, 0.015499287937552264), ('elusage', -0.0119, 0.6084146629542779)]
+-- kappa=0.1
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [0.931, 0.674, 0.976, 0.354, 0.694]
+  rdo_placebo  [0.921, 0.735, 0.832, 0.475, 0.639]
+  rdo-sc meandiff=-0.0402 Wilcoxon p=0.312 sig+=1 sig-=1 per=[('neavote', -0.006, 0.5993546345372709), ('faculty', -0.0907, 0.14529248130993988), ('rabe', 0.0272, 9.113245463451193e-19), ('vineyard', -0.105, 0.03821589699957007), ('elusage', -0.0262, 0.12361702283924236)]
+  rdo-rdo_placebo meandiff=+0.0057 Wilcoxon p=1 sig+=1 sig-=1 per=[('neavote', 0.0104, 0.20668589162140988), ('faculty', -0.0608, 0.4012598419555019), ('rabe', 0.1445, 1.2809996731450626e-33), ('vineyard', -0.1203, 0.02527903959713195), ('elusage', 0.0546, 0.20668589162140988)]
+-- kappa=0.2
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [0.933, 0.731, 0.952, 0.455, 0.734]
+  rdo_placebo  [0.917, 0.696, 0.811, 0.49, 0.624]
+  rdo-sc meandiff=-0.0051 Wilcoxon p=0.625 sig+=0 sig-=0 per=[('neavote', -0.0038, 1.0), ('faculty', -0.0341, 1.0), ('rabe', 0.0031, 1.0), ('vineyard', -0.004, 0.9008349913751912), ('elusage', 0.0134, 1.0)]
+  rdo-rdo_placebo meandiff=+0.0534 Wilcoxon p=0.312 sig+=3 sig-=0 per=[('neavote', 0.0166, 0.0366630703425518), ('faculty', 0.0346, 0.11417054366274551), ('rabe', 0.1412, 1.4775207606589024e-29), ('vineyard', -0.0348, 0.11364813768357976), ('elusage', 0.1092, 5.476243742525891e-08)]
+-- kappa=0.3
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [0.935, 0.767, -1.0, 0.519, 0.734]
+  rdo_placebo  [0.917, 0.696, -1.0, 0.484, 0.609]
+  rdo-sc meandiff=-0.3752 Wilcoxon p=1 sig+=0 sig-=1 per=[('neavote', -0.0024, 1.0), ('faculty', 0.0023, 1.0), ('rabe', -1.9493, 2.300458907464013e-21), ('vineyard', 0.0595, 0.7399698141956508), ('elusage', 0.0138, 1.0)]
+  rdo-rdo_placebo meandiff=+0.0497 Wilcoxon p=0.125 sig+=3 sig-=0 per=[('neavote', 0.018, 0.010357287104422309), ('faculty', 0.0709, 0.028183231274871018), ('rabe', 0.0, 0.19538226834003194), ('vineyard', 0.0347, 0.2720720693312323), ('elusage', 0.1251, 3.345607180523563e-09)]
+-- kappa=0.5
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [-1.0, 0.794, -1.0, 0.536, 0.746]
+  rdo_placebo  [-1.0, 0.674, -1.0, 0.492, 0.609]
+  rdo-sc meandiff=-0.7512 Wilcoxon p=0.812 sig+=0 sig-=2 per=[('neavote', -1.9371, 1.0922196356758214e-36), ('faculty', 0.0287, 0.3544732740373022), ('rabe', -1.9493, 2.8198003048388455e-38), ('vineyard', 0.0765, 0.3544732740373022), ('elusage', 0.0254, 0.3544732740373022)]
+  rdo-rdo_placebo meandiff=+0.0601 Wilcoxon p=0.25 sig+=2 sig-=0 per=[('neavote', 0.0, 1.0), ('faculty', 0.1195, 9.51663396744119e-06), ('rabe', 0.0, 1.0), ('vineyard', 0.044, 0.2000566635023081), ('elusage', 0.1368, 4.3370830117113035e-10)]
+-- kappa=0.6
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [-1.0, 0.794, -1.0, 0.536, 0.746]
+  rdo_placebo  [-1.0, 0.674, -1.0, 0.492, 0.609]
+  rdo-sc meandiff=-0.7512 Wilcoxon p=0.812 sig+=0 sig-=2 per=[('neavote', -1.9371, 2.8198003048388455e-38), ('faculty', 0.0287, 0.3544732740373022), ('rabe', -1.9493, 2.8198003048388455e-38), ('vineyard', 0.0765, 0.3544732740373022), ('elusage', 0.0254, 0.3544732740373022)]
+  rdo-rdo_placebo meandiff=+0.0601 Wilcoxon p=0.25 sig+=2 sig-=0 per=[('neavote', 0.0, 1.0), ('faculty', 0.1195, 9.51663396744119e-06), ('rabe', 0.0, 1.0), ('vineyard', 0.044, 0.2000566635023081), ('elusage', 0.1368, 4.3370830117113035e-10)]
+-- kappa=0.7
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [-1.0, -1.0, -1.0, -0.213, -1.0]
+  rdo_placebo  [-1.0, -1.0, -1.0, 0.045, -1.0]
+  rdo-sc meandiff=-1.6087 Wilcoxon p=0.0625 sig+=0 sig-=5 per=[('neavote', -1.9371, 2.8198003048388455e-38), ('faculty', -1.7649, 6.483818746621038e-31), ('rabe', -1.9493, 2.8198003048388455e-38), ('vineyard', -0.6719, 1.1027809040062492e-06), ('elusage', -1.7201, 5.432540422153844e-29)]
+  rdo-rdo_placebo meandiff=-0.0515 Wilcoxon p=1 sig+=0 sig-=0 per=[('neavote', 0.0, 1.0), ('faculty', 0.0, 1.0), ('rabe', 0.0, 1.0), ('vineyard', -0.2577, 1.0), ('elusage', 0.0, 1.0)]
+-- kappa=1
+  sc           [0.937, 0.765, 0.949, 0.459, 0.72]
+  rdo          [-1.0, -1.0, -1.0, -1.0, -1.0]
+  rdo_placebo  [-1.0, -1.0, -1.0, -1.0, -1.0]
+  rdo-sc meandiff=-1.7661 Wilcoxon p=0.0625 sig+=0 sig-=5 per=[('neavote', -1.9371, 2.8198003048388455e-38), ('faculty', -1.7649, 4.0688812175758586e-36), ('rabe', -1.9493, 2.8198003048388455e-38), ('vineyard', -1.4593, 1.6292852620857654e-37), ('elusage', -1.7201, 6.471553993711949e-38)]
+  rdo-rdo_placebo meandiff=+0.0000 Wilcoxon p=1 sig+=0 sig-=0 per=[('neavote', 0.0, 1.0), ('faculty', 0.0, 1.0), ('rabe', 0.0, 1.0), ('vineyard', 0.0, 1.0), ('elusage', 0.0, 1.0)]
+wall RB {'rdo': 5.4, 'rdo_placebo': 5.11, 'sc': 0.96}
+
+== RC noise (RDO at kappa=0: library uncharged)
+-- noise=0.0  n=6000
+  ssc         -sc R2 meandiff=+0.0086 p=0.578 sig+=2 sig-=0 | succ meandiff=+0.010 p=1
+  ssc_free    -sc R2 meandiff=+0.0104 p=0.0156 sig+=4 sig-=0 | succ meandiff=+0.112 p=0.0488
+  placebo     -sc R2 meandiff=-0.0030 p=0.156 sig+=0 sig-=2 | succ meandiff=-0.073 p=0.0371
+  rdo         -sc R2 meandiff=+0.0110 p=0.0156 sig+=6 sig-=0 | succ meandiff=+0.602 p=0.00195
+  rdo_placebo -sc R2 meandiff=-0.0117 p=0.00195 sig+=0 sig-=9 | succ meandiff=-0.328 p=0.00195
+   mean succ: {'placebo': 0.278, 'rdo': 0.953, 'rdo_placebo': 0.023, 'sc': 0.351, 'ssc': 0.361, 'ssc_free': 0.463}
+   mean of median R2: {'placebo': 0.986, 'rdo': 1.0, 'rdo_placebo': 0.9772, 'sc': 0.9889, 'ssc': 0.9975, 'ssc_free': 0.9994}
+-- noise=0.01  n=6000
+  ssc         -sc R2 meandiff=+0.0080 p=0.0273 sig+=2 sig-=0 | succ meandiff=+0.022 p=1
+  ssc_free    -sc R2 meandiff=+0.0091 p=0.0527 sig+=3 sig-=0 | succ meandiff=+0.042 p=0.125
+  placebo     -sc R2 meandiff=-0.0078 p=0.0273 sig+=0 sig-=3 | succ meandiff=-0.016 p=0.25
+  rdo         -sc R2 meandiff=+0.0096 p=0.131 sig+=5 sig-=4 | succ meandiff=+0.174 p=0.0156
+  rdo_placebo -sc R2 meandiff=-0.0123 p=0.00195 sig+=0 sig-=10 | succ meandiff=-0.020 p=0.25
+   mean succ: {'placebo': 0.011, 'rdo': 0.201, 'rdo_placebo': 0.007, 'sc': 0.027, 'ssc': 0.049, 'ssc_free': 0.069}
+   mean of median R2: {'placebo': 0.9825, 'rdo': 0.9999, 'rdo_placebo': 0.978, 'sc': 0.9903, 'ssc': 0.9982, 'ssc_free': 0.9994}
+-- noise=0.05  n=6000
+  ssc         -sc R2 meandiff=+0.0077 p=0.164 sig+=2 sig-=0 | succ meandiff=+0.002 p=1
+  ssc_free    -sc R2 meandiff=+0.0093 p=0.0488 sig+=3 sig-=0 | succ meandiff=+0.002 p=1
+  placebo     -sc R2 meandiff=-0.0046 p=0.105 sig+=1 sig-=2 | succ meandiff=-0.001 p=1
+  rdo         -sc R2 meandiff=+0.0066 p=0.625 sig+=3 sig-=7 | succ meandiff=+0.012 p=1
+  rdo_placebo -sc R2 meandiff=-0.0120 p=0.00195 sig+=0 sig-=9 | succ meandiff=-0.001 p=1
+   mean succ: {'placebo': 0.0, 'rdo': 0.013, 'rdo_placebo': 0.0, 'sc': 0.001, 'ssc': 0.003, 'ssc_free': 0.003}
+   mean of median R2: {'placebo': 0.9844, 'rdo': 0.9956, 'rdo_placebo': 0.9771, 'sc': 0.9891, 'ssc': 0.9967, 'ssc_free': 0.9983}
+-- noise=0.1  n=6000
+  ssc         -sc R2 meandiff=+0.0048 p=0.00195 sig+=2 sig-=0 | succ meandiff=+0.000 p=1
+  ssc_free    -sc R2 meandiff=+0.0063 p=0.16 sig+=3 sig-=0 | succ meandiff=+0.000 p=1
+  placebo     -sc R2 meandiff=-0.0065 p=0.557 sig+=0 sig-=1 | succ meandiff=+0.000 p=1
+  rdo         -sc R2 meandiff=-0.0072 p=0.193 sig+=2 sig-=7 | succ meandiff=+0.000 p=1
+  rdo_placebo -sc R2 meandiff=-0.0146 p=0.00195 sig+=0 sig-=8 | succ meandiff=+0.000 p=1
+   mean succ: {'placebo': 0.0, 'rdo': 0.0, 'rdo_placebo': 0.0, 'sc': 0.0, 'ssc': 0.0, 'ssc_free': 0.0}
+   mean of median R2: {'placebo': 0.9817, 'rdo': 0.9811, 'rdo_placebo': 0.9737, 'sc': 0.9883, 'ssc': 0.993, 'ssc_free': 0.9946}
+  Page trend (decreasing with noise) ssc: p=0.984
+  Page trend (decreasing with noise) ssc_free: p=0.178
+  Page trend (decreasing with noise) placebo: p=0.873
+  Page trend (decreasing with noise) rdo: p=2.7e-08

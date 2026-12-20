@@ -1,0 +1,137 @@
+n runs = 6000
+
+=== per-problem summary (success rate | median test R2 | mean size | mean wall s | check frac) ===
+F1
+  sc       n=100 succ=0.85 R2med=1.0000 size= 17.6 wall= 1.23 chk=0.00
+  sac      n=100 succ=0.76 R2med=1.0000 size= 16.9 wall= 1.81 chk=0.21
+  ssc      n=100 succ=0.81 R2med=1.0000 size= 14.7 wall= 2.22 chk=0.61
+  ssc_free n=100 succ=0.81 R2med=1.0000 size= 16.2 wall= 2.91 chk=0.60
+  placebo  n=100 succ=0.77 R2med=1.0000 size= 15.5 wall= 2.19 chk=0.67
+  synt     n=100 succ=0.80 R2med=1.0000 size= 17.0 wall= 2.10 chk=0.00
+F2
+  sc       n=100 succ=0.52 R2med=1.0000 size= 28.4 wall= 2.70 chk=0.00
+  sac      n=100 succ=0.65 R2med=1.0000 size= 27.4 wall= 2.52 chk=0.19
+  ssc      n=100 succ=0.60 R2med=1.0000 size= 22.9 wall= 3.86 chk=0.54
+  ssc_free n=100 succ=0.63 R2med=1.0000 size= 27.2 wall= 4.54 chk=0.53
+  placebo  n=100 succ=0.61 R2med=1.0000 size= 23.8 wall= 3.11 chk=0.57
+  synt     n=100 succ=0.57 R2med=1.0000 size= 24.6 wall= 3.18 chk=0.00
+F3
+  sc       n=100 succ=0.43 R2med=0.9997 size= 34.0 wall= 2.95 chk=0.00
+  sac      n=100 succ=0.55 R2med=1.0000 size= 32.5 wall= 2.55 chk=0.19
+  ssc      n=100 succ=0.45 R2med=0.9997 size= 30.5 wall= 4.18 chk=0.55
+  ssc_free n=100 succ=0.46 R2med=1.0000 size= 36.3 wall= 6.75 chk=0.53
+  placebo  n=100 succ=0.35 R2med=0.9992 size= 29.6 wall= 4.33 chk=0.58
+  synt     n=100 succ=0.45 R2med=0.9998 size= 29.6 wall= 3.99 chk=0.00
+F4
+  sc       n=100 succ=0.23 R2med=0.9990 size= 40.7 wall= 3.31 chk=0.00
+  sac      n=100 succ=0.15 R2med=0.9992 size= 45.1 wall= 3.75 chk=0.16
+  ssc      n=100 succ=0.13 R2med=0.9991 size= 37.4 wall= 5.07 chk=0.51
+  ssc_free n=100 succ=0.22 R2med=0.9996 size= 46.0 wall= 8.83 chk=0.48
+  placebo  n=100 succ=0.18 R2med=0.9987 size= 33.3 wall= 4.72 chk=0.54
+  synt     n=100 succ=0.22 R2med=0.9990 size= 35.9 wall= 5.34 chk=0.00
+F5
+  sc       n=100 succ=0.21 R2med=0.9876 size= 44.4 wall= 4.34 chk=0.00
+  sac      n=100 succ=0.29 R2med=0.9906 size= 40.9 wall= 4.63 chk=0.16
+  ssc      n=100 succ=0.43 R2med=0.9976 size= 31.4 wall= 6.05 chk=0.56
+  ssc_free n=100 succ=0.65 R2med=0.9989 size= 40.8 wall= 7.17 chk=0.54
+  placebo  n=100 succ=0.08 R2med=0.9791 size= 34.2 wall= 5.79 chk=0.56
+  synt     n=100 succ=0.29 R2med=0.9917 size= 36.5 wall= 5.71 chk=0.00
+F6
+  sc       n=100 succ=0.72 R2med=1.0000 size= 24.0 wall= 2.21 chk=0.00
+  sac      n=100 succ=0.72 R2med=1.0000 size= 20.3 wall= 2.40 chk=0.21
+  ssc      n=100 succ=0.62 R2med=1.0000 size= 22.1 wall= 4.13 chk=0.54
+  ssc_free n=100 succ=0.67 R2med=1.0000 size= 25.5 wall= 4.18 chk=0.52
+  placebo  n=100 succ=0.56 R2med=1.0000 size= 20.6 wall= 3.30 chk=0.60
+  synt     n=100 succ=0.57 R2med=1.0000 size= 20.2 wall= 3.24 chk=0.00
+F7
+  sc       n=100 succ=0.31 R2med=0.9999 size= 42.0 wall= 4.11 chk=0.00
+  sac      n=100 succ=0.38 R2med=0.9999 size= 44.2 wall= 3.93 chk=0.19
+  ssc      n=100 succ=0.19 R2med=0.9998 size= 40.4 wall= 5.49 chk=0.58
+  ssc_free n=100 succ=0.43 R2med=0.9999 size= 48.8 wall=10.62 chk=0.55
+  placebo  n=100 succ=0.12 R2med=0.9997 size= 32.7 wall= 5.52 chk=0.64
+  synt     n=100 succ=0.32 R2med=0.9999 size= 32.4 wall= 6.10 chk=0.00
+F8
+  sc       n=100 succ=0.13 R2med=0.9972 size= 48.9 wall= 4.41 chk=0.00
+  sac      n=100 succ=0.13 R2med=0.9960 size= 43.9 wall= 4.53 chk=0.17
+  ssc      n=100 succ=0.18 R2med=0.9968 size= 32.8 wall= 5.44 chk=0.67
+  ssc_free n=100 succ=0.26 R2med=0.9980 size= 47.3 wall=13.60 chk=0.64
+  placebo  n=100 succ=0.09 R2med=0.9936 size= 34.5 wall= 5.66 chk=0.67
+  synt     n=100 succ=0.09 R2med=0.9968 size= 39.4 wall= 6.68 chk=0.00
+F9
+  sc       n=100 succ=0.04 R2med=0.9095 size= 20.7 wall= 1.20 chk=0.00
+  sac      n=100 succ=0.03 R2med=0.9000 size= 16.8 wall= 1.27 chk=0.24
+  ssc      n=100 succ=0.05 R2med=0.9858 size= 15.0 wall= 1.34 chk=0.62
+  ssc_free n=100 succ=0.14 R2med=0.9980 size= 18.1 wall= 2.90 chk=0.58
+  placebo  n=100 succ=0.02 R2med=0.9161 size= 12.4 wall= 1.41 chk=0.67
+  synt     n=100 succ=0.03 R2med=0.9301 size= 15.9 wall= 1.65 chk=0.00
+F10
+  sc       n=100 succ=0.07 R2med=0.9966 size= 13.7 wall= 1.15 chk=0.00
+  sac      n=100 succ=0.02 R2med=0.9938 size= 15.9 wall= 1.24 chk=0.25
+  ssc      n=100 succ=0.15 R2med=0.9967 size= 12.2 wall= 1.36 chk=0.63
+  ssc_free n=100 succ=0.36 R2med=0.9995 size= 16.5 wall= 2.37 chk=0.58
+  placebo  n=100 succ=0.00 R2med=0.9731 size= 10.7 wall= 1.22 chk=0.70
+  synt     n=100 succ=0.02 R2med=0.9933 size= 16.7 wall= 1.53 chk=0.00
+
+=== pre-registered contrasts ===
+F1
+    C1 success  ssc-placebo: diff=+0.0400 [-0.0700,+0.1600] Welch p=0.49 MW p=0.49 d=+0.10
+    C1 testR2   ssc-placebo: diff=-0.0000 [-0.0041,+0.0044] Welch p=0.99 MW p=0.56 d=-0.00
+    C2 testR2   ssc-sc: diff=-0.0021 [-0.0055,-0.0001] Welch p=0.15 MW p=0.4 d=-0.21
+F2
+    C1 success  ssc-placebo: diff=-0.0100 [-0.1400,+0.1200] Welch p=0.89 MW p=0.89 d=-0.02
+    C1 testR2   ssc-placebo: diff=+0.0009 [+0.0003,+0.0017] Welch p=0.0099 MW p=0.43 d=+0.37
+    C2 testR2   ssc-sc: diff=+0.0013 [+0.0004,+0.0025] Welch p=0.02 MW p=0.13 d=+0.33
+F3
+    C1 success  ssc-placebo: diff=+0.1000 [-0.0300,+0.2400] Welch p=0.15 MW p=0.15 d=+0.20
+    C1 testR2   ssc-placebo: diff=-0.0609 [-0.1401,+0.0033] Welch p=0.1 MW p=0.068 d=-0.23
+    C2 testR2   ssc-sc: diff=-0.0686 [-0.1475,-0.0089] Welch p=0.061 MW p=0.8 d=-0.27
+F4
+    C1 success  ssc-placebo: diff=-0.0500 [-0.1500,+0.0500] Welch p=0.33 MW p=0.33 d=-0.14
+    C1 testR2   ssc-placebo: diff=-0.0227 [-0.0744,+0.0136] Welch p=0.33 MW p=0.12 d=-0.14
+    C2 testR2   ssc-sc: diff=-0.0076 [-0.0659,+0.0491] Welch p=0.8 MW p=0.64 d=-0.04
+F5
+    C1 success  ssc-placebo: diff=+0.3500 [+0.2400,+0.4600] Welch p=5.8e-09 MW p=1.5e-08 d=+0.87
+    C1 testR2   ssc-placebo: diff=+0.0332 [-0.0415,+0.1054] Welch p=0.38 MW p=1.3e-09 d=+0.12
+    C2 testR2   ssc-sc: diff=+0.0652 [-0.0290,+0.1626] Welch p=0.19 MW p=1.3e-05 d=+0.19
+F6
+    C1 success  ssc-placebo: diff=+0.0600 [-0.0800,+0.1900] Welch p=0.39 MW p=0.39 d=+0.12
+    C1 testR2   ssc-placebo: diff=-0.0013 [-0.0069,+0.0037] Welch p=0.63 MW p=0.23 d=-0.07
+    C2 testR2   ssc-sc: diff=-0.0033 [-0.0084,+0.0009] Welch p=0.18 MW p=0.25 d=-0.19
+F7
+    C1 success  ssc-placebo: diff=+0.0700 [-0.0300,+0.1700] Welch p=0.17 MW p=0.17 d=+0.19
+    C1 testR2   ssc-placebo: diff=+0.0001 [-0.0598,+0.0596] Welch p=1 MW p=0.025 d=+0.00
+    C2 testR2   ssc-sc: diff=-0.0208 [-0.0637,+0.0020] Welch p=0.3 MW p=0.066 d=-0.15
+F8
+    C1 success  ssc-placebo: diff=+0.0900 [+0.0000,+0.1900] Welch p=0.063 MW p=0.064 d=+0.26
+    C1 testR2   ssc-placebo: diff=-0.0089 [-0.0574,+0.0336] Welch p=0.7 MW p=0.0029 d=-0.05
+    C2 testR2   ssc-sc: diff=+0.0037 [-0.0505,+0.0554] Welch p=0.89 MW p=0.98 d=+0.02
+F9
+    C1 success  ssc-placebo: diff=+0.0300 [-0.0200,+0.0800] Welch p=0.25 MW p=0.25 d=+0.16
+    C1 testR2   ssc-placebo: diff=+0.0525 [+0.0197,+0.0843] Welch p=0.0016 MW p=3e-06 d=+0.45
+    C2 testR2   ssc-sc: diff=+0.0515 [+0.0209,+0.0828] Welch p=0.0014 MW p=2.3e-05 d=+0.46
+F10
+    C1 success  ssc-placebo: diff=+0.1500 [+0.0800,+0.2200] Welch p=6.3e-05 MW p=6e-05 d=+0.59
+    C1 testR2   ssc-placebo: diff=+0.0158 [+0.0116,+0.0204] Welch p=4.4e-11 MW p=1.6e-13 d=+1.00
+    C2 testR2   ssc-sc: diff=+0.0016 [-0.0015,+0.0049] Welch p=0.33 MW p=0.41 d=+0.14
+
+=== pooled across problems (per-problem means, paired) ===
+  sc       success rate: mean over problems = 0.3510
+  sac      success rate: mean over problems = 0.3680
+  ssc      success rate: mean over problems = 0.3610
+  ssc_free success rate: mean over problems = 0.4630
+  placebo  success rate: mean over problems = 0.2780
+  synt     success rate: mean over problems = 0.3360
+  sc       median test R2: mean over problems = 0.9889
+  sac      median test R2: mean over problems = 0.9880
+  ssc      median test R2: mean over problems = 0.9975
+  ssc_free median test R2: mean over problems = 0.9994
+  placebo  median test R2: mean over problems = 0.9860
+  synt     median test R2: mean over problems = 0.9911
+
+=== wall-clock note: mean wall seconds per arm (budget-matched runs) ===
+  sc       wall= 2.76s  (n=1000)
+  sac      wall= 2.86s  (n=1000)
+  ssc      wall= 3.92s  (n=1000)
+  ssc_free wall= 6.39s  (n=1000)
+  placebo  wall= 3.73s  (n=1000)
+  synt     wall= 3.95s  (n=1000)

@@ -1,0 +1,82 @@
+[ds_grid] n runs = 3000
+
+=== per-problem summary (success rate | median test R2 | mean size | mean wall s | check frac) ===
+neavote
+  sc       n=100 succ=0.00 R2med=0.9411 size= 32.0 wall= 1.57 chk=0.00
+  sac      n=100 succ=0.00 R2med=0.9374 size= 30.0 wall= 1.65 chk=0.16
+  ssc      n=100 succ=0.00 R2med=0.9349 size= 19.9 wall= 2.05 chk=0.66
+  ssc_free n=100 succ=0.00 R2med=0.9373 size= 30.3 wall= 5.43 chk=0.65
+  placebo  n=100 succ=0.00 R2med=0.9328 size= 23.1 wall= 1.88 chk=0.66
+  synt     n=100 succ=0.00 R2med=0.9354 size= 26.2 wall= 1.99 chk=0.00
+faculty
+  sc       n=100 succ=0.00 R2med=0.7649 size= 42.4 wall= 3.19 chk=0.00
+  sac      n=100 succ=0.00 R2med=0.7603 size= 38.1 wall= 3.31 chk=0.21
+  ssc      n=100 succ=0.00 R2med=0.7609 size= 33.1 wall= 3.86 chk=0.62
+  ssc_free n=100 succ=0.00 R2med=0.7245 size= 47.3 wall= 8.15 chk=0.57
+  placebo  n=100 succ=0.00 R2med=0.7323 size= 25.1 wall= 3.64 chk=0.69
+  synt     n=100 succ=0.00 R2med=0.7310 size= 33.1 wall= 4.43 chk=0.00
+rabe
+  sc       n=100 succ=0.00 R2med=0.9493 size= 28.2 wall= 1.59 chk=0.00
+  sac      n=100 succ=0.00 R2med=0.9354 size= 22.0 wall= 1.80 chk=0.24
+  ssc      n=100 succ=0.00 R2med=0.9447 size= 20.9 wall= 2.05 chk=0.62
+  ssc_free n=100 succ=0.00 R2med=0.9585 size= 32.7 wall= 3.33 chk=0.56
+  placebo  n=100 succ=0.00 R2med=0.9237 size= 15.6 wall= 1.73 chk=0.69
+  synt     n=100 succ=0.00 R2med=0.9535 size= 22.8 wall= 2.02 chk=0.00
+vineyard
+  sc       n=100 succ=0.00 R2med=0.4774 size= 48.5 wall= 3.15 chk=0.00
+  sac      n=100 succ=0.00 R2med=0.4785 size= 44.5 wall= 3.07 chk=0.20
+  ssc      n=100 succ=0.00 R2med=0.4993 size= 35.3 wall= 3.98 chk=0.58
+  ssc_free n=100 succ=0.00 R2med=0.4294 size= 51.0 wall= 6.95 chk=0.53
+  placebo  n=100 succ=0.00 R2med=0.5292 size= 29.0 wall= 4.29 chk=0.66
+  synt     n=100 succ=0.00 R2med=0.4492 size= 37.6 wall= 4.97 chk=0.00
+elusage
+  sc       n=100 succ=0.00 R2med=0.7090 size= 42.5 wall= 2.74 chk=0.00
+  sac      n=100 succ=0.00 R2med=0.7199 size= 45.2 wall= 3.06 chk=0.16
+  ssc      n=100 succ=0.00 R2med=0.7220 size= 26.5 wall= 3.77 chk=0.65
+  ssc_free n=100 succ=0.00 R2med=0.7137 size= 47.8 wall= 7.75 chk=0.60
+  placebo  n=100 succ=0.00 R2med=0.7274 size= 26.0 wall= 3.41 chk=0.65
+  synt     n=100 succ=0.00 R2med=0.7171 size= 33.9 wall= 3.58 chk=0.00
+
+=== pre-registered contrasts ===
+neavote
+    C1 success  ssc-placebo: diff=+0.0000 [+0.0000,+0.0000] Welch p=nan MW p=1 d=+0.00
+    C1 testR2   ssc-placebo: diff=-0.0028 [-0.0188,+0.0138] Welch p=0.74 MW p=0.6 d=-0.05
+    C2 testR2   ssc-sc: diff=+0.0007 [-0.0221,+0.0312] Welch p=0.96 MW p=0.2 d=+0.01
+faculty
+    C1 success  ssc-placebo: diff=+0.0000 [+0.0000,+0.0000] Welch p=nan MW p=1 d=+0.00
+    C1 testR2   ssc-placebo: diff=-0.0197 [-0.1255,+0.0825] Welch p=0.71 MW p=0.54 d=-0.05
+    C2 testR2   ssc-sc: diff=+0.0108 [-0.1082,+0.1299] Welch p=0.86 MW p=0.81 d=+0.03
+rabe
+    C1 success  ssc-placebo: diff=+0.0000 [+0.0000,+0.0000] Welch p=nan MW p=1 d=+0.00
+    C1 testR2   ssc-placebo: diff=+0.0155 [+0.0006,+0.0304] Welch p=0.048 MW p=0.0077 d=+0.28
+    C2 testR2   ssc-sc: diff=-0.0091 [-0.0227,+0.0041] Welch p=0.19 MW p=0.52 d=-0.19
+vineyard
+    C1 success  ssc-placebo: diff=+0.0000 [+0.0000,+0.0000] Welch p=nan MW p=1 d=+0.00
+    C1 testR2   ssc-placebo: diff=+0.0085 [-0.0865,+0.1053] Welch p=0.86 MW p=0.81 d=+0.02
+    C2 testR2   ssc-sc: diff=+0.0282 [-0.0647,+0.1217] Welch p=0.55 MW p=0.45 d=+0.08
+elusage
+    C1 success  ssc-placebo: diff=+0.0000 [+0.0000,+0.0000] Welch p=nan MW p=1 d=+0.00
+    C1 testR2   ssc-placebo: diff=+0.0017 [-0.0423,+0.0441] Welch p=0.94 MW p=0.82 d=+0.01
+    C2 testR2   ssc-sc: diff=+0.0359 [-0.0190,+0.0945] Welch p=0.22 MW p=0.63 d=+0.17
+
+=== pooled across problems (per-problem means, paired) ===
+  sc       success rate: mean over problems = 0.0000
+  sac      success rate: mean over problems = 0.0000
+  ssc      success rate: mean over problems = 0.0000
+  ssc_free success rate: mean over problems = 0.0000
+  placebo  success rate: mean over problems = 0.0000
+  synt     success rate: mean over problems = 0.0000
+  sc       median test R2: mean over problems = 0.7683
+  sac      median test R2: mean over problems = 0.7663
+  ssc      median test R2: mean over problems = 0.7724
+  ssc_free median test R2: mean over problems = 0.7527
+  placebo  median test R2: mean over problems = 0.7691
+  synt     median test R2: mean over problems = 0.7572
+
+=== wall-clock note: mean wall seconds per arm (budget-matched runs) ===
+  sc       wall= 2.45s  (n=500)
+  sac      wall= 2.58s  (n=500)
+  ssc      wall= 3.14s  (n=500)
+  ssc_free wall= 6.32s  (n=500)
+  placebo  wall= 2.99s  (n=500)
+  synt     wall= 3.40s  (n=500)

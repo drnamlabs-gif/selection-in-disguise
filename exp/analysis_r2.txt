@@ -1,0 +1,139 @@
+== Nguyen success: OR vs sc, 95% CI
+   sac {'OR': 1.1048, 'lo': 0.8935, 'hi': 1.366, 'p': 0.3575}
+   ssc {'OR': 1.0606, 'lo': 0.8575, 'hi': 1.3118, 'p': 0.5877}
+   ssc_free {'OR': 1.8872, 'lo': 1.5294, 'hi': 2.3287, 'p': 0.0}
+   placebo {'OR': 0.6368, 'lo': 0.5117, 'hi': 0.7926, 'p': 0.0001}
+   synt {'OR': 0.9145, 'lo': 0.7384, 'hi': 1.1327, 'p': 0.4131}
+== PMLB median regression vs sc (dataset effects)
+   sac {'diff': -0.0059, 'lo': -0.0172, 'hi': 0.0054, 'p': 0.3053}
+   ssc {'diff': -0.0017, 'lo': -0.013, 'hi': 0.0096, 'p': 0.7685}
+   ssc_free {'diff': -0.0016, 'lo': -0.0129, 'hi': 0.0097, 'p': 0.7838}
+   placebo {'diff': -0.0091, 'lo': -0.0204, 'hi': 0.0022, 'p': 0.1127}
+   synt {'diff': -0.0042, 'lo': -0.0155, 'hi': 0.0071, 'p': 0.4648}
+== PMLB rdo median regression vs sc, kappa=0
+   rdo {'diff': 0.0021, 'lo': -0.0115, 'hi': 0.0157, 'p': 0.7652}
+   rdo_placebo {'diff': -0.0209, 'lo': -0.0345, 'hi': -0.0073, 'p': 0.0027}
+== PMLB rdo median regression vs sc, kappa=0.1
+   rdo {'diff': 0.0004, 'lo': -0.013, 'hi': 0.0138, 'p': 0.9508}
+   rdo_placebo {'diff': -0.0623, 'lo': -0.0757, 'hi': -0.0489, 'p': 0.0}
+== PMLB rdo median regression vs sc, kappa=0.2
+   rdo {'diff': -0.0012, 'lo': -0.0143, 'hi': 0.0119, 'p': 0.8613}
+   rdo_placebo {'diff': -0.0745, 'lo': -0.0876, 'hi': -0.0614, 'p': 0.0}
+== PMLB rdo median regression vs sc, kappa=0.3
+   rdo {'diff': -0.0342, 'lo': -0.0505, 'hi': -0.018, 'p': 0.0}
+   rdo_placebo {'diff': -0.0898, 'lo': -0.1061, 'hi': -0.0735, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=0
+   rdo {'OR': 77.7986, 'lo': 53.056, 'hi': 114.0799, 'p': 0.0}
+   rdo_placebo {'OR': 0.0214, 'lo': 0.0129, 'hi': 0.0352, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=0.2
+   rdo {'OR': 8.7095, 'lo': 6.7769, 'hi': 11.1931, 'p': 0.0}
+   rdo_placebo {'OR': 0.0035, 'lo': 0.0012, 'hi': 0.0097, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=0.3
+   rdo {'OR': 3.8293, 'lo': 3.047, 'hi': 4.8125, 'p': 0.0}
+   rdo_placebo {'OR': 0.0016, 'lo': 0.0004, 'hi': 0.0068, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=0.4
+   rdo {'OR': 2.4135, 'lo': 1.941, 'hi': 3.001, 'p': 0.0}
+   rdo_placebo {'OR': 0.0007, 'lo': 0.0001, 'hi': 0.0055, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=0.5
+   rdo {'OR': 1.5669, 'lo': 1.2628, 'hi': 1.9442, 'p': 0.0}
+   rdo_placebo {'OR': 0.0007, 'lo': 0.0001, 'hi': 0.005, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=0.6
+   rdo {'OR': 1.0376, 'lo': 0.8349, 'hi': 1.2894, 'p': 0.7395}
+   rdo_placebo {'OR': 0.0006, 'lo': 0.0001, 'hi': 0.0046, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=0.7
+   rdo {'OR': 0.7145, 'lo': 0.5713, 'hi': 0.8936, 'p': 0.0032}
+   rdo_placebo {'OR': 0.0006, 'lo': 0.0001, 'hi': 0.0044, 'p': 0.0}
+== Nguyen rdo OR vs sc, kappa=1
+   rdo {'OR': 0.2011, 'lo': 0.1519, 'hi': 0.2662, 'p': 0.0}
+   rdo_placebo {'OR': 0.0004, 'lo': 0.0001, 'hi': 0.0032, 'p': 0.0}
+== Friedman sc/rdo/rdo_placebo kappa 0: {'nguyen': [20.0, 4.539992976248486e-05], 'pmlb': [2.8000000000000043, 0.24659696394160596]}
+== noise 0.01: per-problem success (sc, rdo), noise sd, P(true function hits every case)
+   F1 {'noise_sd': 0.0098, 'p_true_all_hits': 0.0007, 'sc': 0.02, 'rdo': 0.05}
+   F2 {'noise_sd': 0.0108, 'p_true_all_hits': 0.0002, 'sc': 0.0, 'rdo': 0.05}
+   F3 {'noise_sd': 0.0133, 'p_true_all_hits': 0.0, 'sc': 0.0, 'rdo': 0.01}
+   F4 {'noise_sd': 0.0144, 'p_true_all_hits': 0.0, 'sc': 0.0, 'rdo': 0.01}
+   F5 {'noise_sd': 0.0016, 'p_true_all_hits': 1.0, 'sc': 0.2, 'rdo': 1.0}
+   F6 {'noise_sd': 0.0094, 'p_true_all_hits': 0.0011, 'sc': 0.0, 'rdo': 0.0}
+   F7 {'noise_sd': 0.008, 'p_true_all_hits': 0.0083, 'sc': 0.0, 'rdo': 0.13}
+   F8 {'noise_sd': 0.0046, 'p_true_all_hits': 0.5317, 'sc': 0.05, 'rdo': 0.76}
+   F9 {'noise_sd': 0.0058, 'p_true_all_hits': 0.0001, 'sc': 0.0, 'rdo': 0.0}
+   F10 {'noise_sd': 0.0089, 'p_true_all_hits': 0.0, 'sc': 0.0, 'rdo': 0.0}
+== median best-program size {'RA': {'rdo': 18.0, 'rdo_placebo': 59.0, 'sc': 27.0}, 'RB': {'rdo': 94.0, 'rdo_placebo': 53.0, 'sc': 38.0}}
+== rdo don't-care fraction {'RA': 0.10883580000000001, 'RB': 0.1969418}
+== wall {'RA': {'mean': {'rdo': 1.33846, 'rdo_placebo': 8.69873, 'sc': 1.1985999999999999}, 'median': {'rdo': 0.42, 'rdo_placebo': 10.21, 'sc': 1.09}}, 'RB': {'mean': {'rdo': 5.40278, 'rdo_placebo': 5.10842, 'sc': 0.9591799999999999}, 'median': {'rdo': 5.57, 'rdo_placebo': 5.705, 'sc': 0.91}}}
+== round-1 median sizes {'nguyen': {'placebo': 21.0, 'sac': 25.5, 'sc': 26.0, 'ssc': 21.0, 'ssc_free': 26.0, 'synt': 24.0}, 'pmlb': {'placebo': 21.0, 'sac': 33.5, 'sc': 37.0, 'ssc': 24.0, 'ssc_free': 39.0, 'synt': 30.0}}
+== round-2 controls kappa=0
+   sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353 | pmlb [0.937, 0.765, 0.949, 0.459, 0.72]
+   rdo          succ [np.float64(1.0), np.float64(0.99), np.float64(0.9), np.float64(0.88), np.float64(0.99), np.float64(0.99), np.float64(0.98), np.float64(0.98), np.float64(0.91), np.float64(0.91)] mean=0.953 | pmlb [0.935, 0.576, 0.996, 0.253, 0.602]
+   rdo_placebo  succ [np.float64(0.12), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.04), np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.0), np.float64(0.01)] mean=0.023 | pmlb [0.931, 0.734, 0.9, 0.479, 0.686]
+   rdo_freq     succ [np.float64(0.79), np.float64(0.35), np.float64(0.18), np.float64(0.03), np.float64(0.2), np.float64(0.37), np.float64(0.18), np.float64(0.07), np.float64(0.02), np.float64(0.02)] mean=0.221 | pmlb [0.94, 0.712, 0.943, 0.506, 0.728]
+   rdo_shuf     succ [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.07), np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.008 | pmlb [0.934, 0.625, 0.838, 0.375, 0.619]
+   rdo-rdo_freq-success: mean=+0.7320 W p=0.00195 +10 -0
+   rdo-rdo_freq-test_r2: mean=+0.0041 W p=0.00391 +9 -0
+   rdo_freq-sc-success: mean=-0.1320 W p=0.00195 +0 -3
+   rdo-rdo_freq-pmlb: mean=-0.0931 W p=0.188 +1 -2
+   rdo_freq-sc-pmlb: mean=-0.0006 W p=1 +0 -0
+   rdo-rdo_shuf-success: mean=+0.9450 W p=0.00195 +10 -0
+   rdo-rdo_shuf-test_r2: mean=+0.0716 W p=0.00195 +10 -0
+   rdo_shuf-sc-success: mean=-0.3450 W p=0.00195 +0 -8
+   rdo-rdo_shuf-pmlb: mean=-0.0058 W p=0.812 +1 -0
+   rdo_shuf-sc-pmlb: mean=-0.0878 W p=0.0625 +0 -3
+== round-2 controls kappa=0.2
+   sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353 | pmlb [0.937, 0.765, 0.949, 0.459, 0.72]
+   rdo          succ [np.float64(0.99), np.float64(0.9), np.float64(0.43), np.float64(0.54), np.float64(0.98), np.float64(0.93), np.float64(0.94), np.float64(0.9), np.float64(0.26), np.float64(0.17)] mean=0.704 | pmlb [0.933, 0.731, 0.952, 0.455, 0.734]
+   rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.02), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.01)] mean=0.004 | pmlb [0.917, 0.696, 0.811, 0.49, 0.624]
+   rdo_freq     succ [np.float64(0.36), np.float64(0.03), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.03), np.float64(0.02), np.float64(0.01), np.float64(0.01), np.float64(0.0)] mean=0.046 | pmlb [0.924, 0.742, 0.805, 0.524, 0.65]
+   rdo_shuf     succ [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.03), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.003 | pmlb [0.922, 0.623, 0.775, 0.474, 0.603]
+   rdo-rdo_freq-success: mean=+0.6580 W p=0.00195 +10 -0
+   rdo-rdo_freq-test_r2: mean=+0.0706 W p=0.00195 +10 -0
+   rdo_freq-sc-success: mean=-0.3070 W p=0.00195 +0 -8
+   rdo-rdo_freq-pmlb: mean=+0.0320 W p=0.625 +2 -1
+   rdo_freq-sc-pmlb: mean=-0.0371 W p=0.312 +0 -2
+   rdo-rdo_shuf-success: mean=+0.7010 W p=0.00195 +10 -0
+   rdo-rdo_shuf-test_r2: mean=+0.1385 W p=0.00195 +10 -0
+   rdo_shuf-sc-success: mean=-0.3500 W p=0.00195 +0 -8
+   rdo-rdo_shuf-pmlb: mean=+0.0814 W p=0.188 +3 -0
+   rdo_shuf-sc-pmlb: mean=-0.0864 W p=0.188 +0 -3
+== round-2 controls kappa=0.3
+   sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353 | pmlb [0.937, 0.765, 0.949, 0.459, 0.72]
+   rdo          succ [np.float64(0.99), np.float64(0.78), np.float64(0.27), np.float64(0.35), np.float64(0.94), np.float64(0.71), np.float64(0.84), np.float64(0.84), np.float64(0.0), np.float64(0.0)] mean=0.572 | pmlb [0.935, 0.767, -1.0, 0.519, 0.734]
+   rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.002 | pmlb [0.917, 0.696, -1.0, 0.484, 0.609]
+   rdo_freq     succ [np.float64(0.17), np.float64(0.03), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.02), np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.023 | pmlb [0.914, 0.729, -1.0, 0.493, 0.65]
+   rdo_shuf     succ [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.03), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.003 | pmlb [0.923, 0.617, -1.0, 0.42, 0.604]
+   rdo-rdo_freq-success: mean=+0.5490 W p=0.00781 +8 -0
+   rdo-rdo_freq-test_r2: mean=+0.0428 W p=0.00781 +8 -0
+   rdo_freq-sc-success: mean=-0.3300 W p=0.00195 +0 -8
+   rdo-rdo_freq-pmlb: mean=+0.0335 W p=0.125 +2 -0
+   rdo_freq-sc-pmlb: mean=-0.4088 W p=0.188 +0 -3
+   rdo-rdo_shuf-success: mean=+0.5690 W p=0.00781 +8 -0
+   rdo-rdo_shuf-test_r2: mean=+0.1003 W p=0.00781 +8 -0
+   rdo_shuf-sc-success: mean=-0.3500 W p=0.00195 +0 -8
+   rdo-rdo_shuf-pmlb: mean=+0.0781 W p=0.125 +3 -0
+   rdo_shuf-sc-pmlb: mean=-0.4533 W p=0.0625 +0 -3
+== round-2 controls kappa=1
+   sc           succ [np.float64(0.86), np.float64(0.54), np.float64(0.45), np.float64(0.21), np.float64(0.24), np.float64(0.72), np.float64(0.28), np.float64(0.13), np.float64(0.04), np.float64(0.06)] mean=0.353 | pmlb [0.937, 0.765, 0.949, 0.459, 0.72]
+   rdo          succ [np.float64(0.87), np.float64(0.12), np.float64(0.0), np.float64(0.0), np.float64(0.07), np.float64(0.23), np.float64(0.1), np.float64(0.21), np.float64(0.0), np.float64(0.0)] mean=0.160 | pmlb [-1.0, -1.0, -1.0, -1.0, -1.0]
+   rdo_placebo  succ [np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.001 | pmlb [-1.0, -1.0, -1.0, -1.0, -1.0]
+   rdo_freq     succ [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.000 | pmlb [-1.0, -1.0, -1.0, -1.0, -1.0]
+   rdo_shuf     succ [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.01), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] mean=0.001 | pmlb [-1.0, -1.0, -1.0, -1.0, -1.0]
+   rdo-rdo_freq-success: mean=+0.1600 W p=0.0312 +5 -0
+   rdo-rdo_freq-test_r2: mean=+0.1754 W p=0.00781 +8 -0
+   rdo_freq-sc-success: mean=-0.3530 W p=0.00195 +0 -8
+   rdo-rdo_freq-pmlb: mean=+0.0000 W p=1 +0 -0
+   rdo_freq-sc-pmlb: mean=-1.7661 W p=0.0625 +0 -5
+   rdo-rdo_shuf-success: mean=+0.1590 W p=0.0312 +5 -0
+   rdo-rdo_shuf-test_r2: mean=+0.1310 W p=0.00781 +8 -0
+   rdo_shuf-sc-success: mean=-0.3520 W p=0.00195 +0 -8
+   rdo-rdo_shuf-pmlb: mean=+0.0000 W p=1 +0 -0
+   rdo_shuf-sc-pmlb: mean=-1.7661 W p=0.0625 +0 -5
+== mean inserted subtree size {'RD/rdo_freq': 5.43667, 'RD/rdo_shuf': 15.525129999999999, 'RE/rdo_freq': 5.40226, 'RE/rdo_shuf': 14.44214, 'RF/rdo': 12.149863333333332}
+   H5d kappa=0 noise=0.01: mean=+0.0096 W p=0.131 +5 -4
+   H5d kappa=0 noise=0.05: mean=+0.0069 W p=0.695 +3 -7
+   H5d kappa=0 noise=0.1: mean=-0.0055 W p=0.16 +2 -7
+   H5d kappa=0.2 noise=0.01: mean=+0.0088 W p=0.0371 +6 -1
+   H5d kappa=0.2 noise=0.05: mean=+0.0084 W p=0.719 +3 -3
+   H5d kappa=0.2 noise=0.1: mean=+0.0034 W p=0.492 +3 -5
+   H5d kappa=0.3 noise=0.01: mean=-0.3904 W p=0.922 +3 -2
+   H5d kappa=0.3 noise=0.05: mean=-0.3904 W p=0.232 +2 -2
+   H5d kappa=0.3 noise=0.1: mean=-0.3943 W p=0.0645 +1 -5
+== RF reproduces RC rdo (fraction of runs with identical R2): 0.723
